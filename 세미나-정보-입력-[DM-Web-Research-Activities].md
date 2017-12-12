@@ -1,6 +1,7 @@
 # DM Web Activites
 랩세미나 진행 내용을 홈페이지에 공유하는 탭에 정보를 입력하는 방법에 대한 안내입니다.
 
+<br>
 
 ## 세미나 정보 입력
 
@@ -9,6 +10,7 @@
 [접속하기](dm.snu.ac.kr/ko/activity_form)
 > `CAUTION` 해당 페이지는 별도의 권한 설정 없이 public하게 공개되어 있기 때문에 누구나 입력이 가능합니다. 따라서 해당 페이지의 URL이 유출되지 않도록 각별히 신경써주시기 바랍니다.
 
+<br>
 
 ### 양식 제출 요령
 
@@ -30,8 +32,12 @@
     >
     > ~~(X) 직접적인 논문 PDF 링크(https://arxiv.org/pdf/1408.5882v2.pdf)~~
 
+<br>
+
 ### Verify
 http://dm.snu.ac.kr/ko/research/activities 에 접속하여 확인
+
+<br>
 
 ## FAQ
 **이전 날짜의 세미나 내용은 어떻게 기록해야하나요?**
@@ -42,6 +48,8 @@ http://dm.snu.ac.kr/ko/research/activities 에 접속하여 확인
 
 **버그나 오류가 있어요.**
 - 아래 Contact에 있는 해당 학기 홈페이지 담당에게 문의 바랍니다.
+
+<br>
 
 ## Contact
 - 2018 Spring : 신동민, 류성원
