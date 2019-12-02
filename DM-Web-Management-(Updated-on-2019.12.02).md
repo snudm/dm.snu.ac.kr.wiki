@@ -66,7 +66,7 @@ uwsgi --socket 0.0.0.0:80 --protocol=http -w wsgi --callable app
 웹페이지 관리자 권한이 있는 (root 권한) 사람만 유저를 새롭게 추가할 수 있다.
 
 ```bash
-ssh ADMIN@110.10.174.85 # One of Admins 
+ssh ADMIN@1.234.53.92 # One of Admins 
 sudo adduser --home /home/USERNAME USERNAME
 usermod -aG sudo USERNAME
 ```
