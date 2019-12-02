@@ -24,7 +24,7 @@ conda activate py27
 conda install Flask==0.9
 conda install Flask-Babel==0.8
 conda install markdown==2.5.2
-source deactivate
+conda deactivate
 ```
 
 ### Run Server using uWSGI
