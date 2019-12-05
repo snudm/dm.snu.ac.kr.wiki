@@ -52,6 +52,7 @@ http://dm.snu.ac.kr/ko/research/activities 에 접속하여 확인
 <br>
 
 ## Contact
+- 2019 Fall : 박지혜, 임성연
 - 2019 Spring : 류성원, 박지혜
 - 2018 Spring : 신동민, 류성원
 - 2017 Fall : 송석민, 신동민
