@@ -45,7 +45,7 @@ git push
 
 ### Deploy 
 ```bash
-ssh web@1.234.53.92
+ssh root@1.234.53.92
 cd /var/apps/dm.snu.ac.kr/  #서버내에 코드가 저장된 폴더로 이동
 git pull origin master # git 코드를 서버로 붙여넣기
 ```
