@@ -54,12 +54,16 @@ git pull origin master # git 코드를 서버로 붙여넣기
 ```bash
 ssh root@1.234.53.92
 
+tmux attach -t dmlab
+
 ps -ef | grep app  #uwsgi 실행 프로세스 확인
 kill -9 프로세스ID  #uwsgi 실행 프로세스 kill
 
 conda activate py27
 cd /var/apps/dm.snu.ac.kr
 uwsgi --socket 0.0.0.0:80 --protocol=http -w wsgi --callable app
+
+# 키보드 Ctrl + b 함께 누른 후 키보드 d 눌러서 빠져나오기
 ```
 
 ### Add Web Admin
