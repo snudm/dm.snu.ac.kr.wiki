@@ -57,8 +57,7 @@ ssh root@1.234.53.92
 
 tmux attach -t dmlab
 
-ps -ef | grep app  #uwsgi 실행 프로세스 확인
-kill -9 프로세스ID  #uwsgi 실행 프로세스 kill
+# Ctrl C : 프로세스 죽이기
 
 conda activate py27
 cd /var/apps/dm.snu.ac.kr
